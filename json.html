@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //JSON
+        //1.PARCE() 2.STRINGIFY
+
+        let obj1=`{
+        "name":"Dinesh",
+        "age":24,
+        "city":"Kallakurichi"
+        }`
+        console.log(obj1)
+
+        //JSON TO NORMAL(JSON.PARSE)
+
+        let a=JSON.parse(obj1)
+        console.log(a)
+
+        let obj2={
+            name:"Dinesh",
+            age:23,
+            city:"Kallakurichi",
+            State:"TamilNadu"
+        }
+        console.log(obj2)
+        //NORMAL TO JSON(JSON.STRINGFY)
+        let b=JSON.stringify(obj2)
+        console.log(b)
+    </script>
+</body>
+</html>

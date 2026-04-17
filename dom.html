@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM IN JS</title>
+</head>
+<body>
+    <div id="parent">
+        <h1 id="demo">raja</h1>
+    <p class="cls">Chintu</p>
+    <h2>Mintu</h2>
+    <p class="cls">Lakshmi</p>
+    <h2 id="demo1">hiii</h2>
+    <p id="helo">HELLO</p>
+    </div>
+    <script>
+       //GETELEMENTBYID.....IT IS USED TO RETURN ENTIRE ELEMENT WITH RESPECT TO  ID...
+       let a=document.getElementById("demo")
+       console.log(a)
+       //GETELEMENTBYCLASSNAME..IT USED TO RETURN ALL THE ELEMENT WITH RESPECT TO CLASSNAME IN THE FORM OF HTML COLLECTION...
+       let b=document.getElementsByClassName("cls")
+       console.log(b)
+       //GETELEMENTBYTAGNAME......IT IS USED TO RETURN ALL THE ELEMENT WITH REPECT TAGNAME IN THE FORM OF HTML COLLECTION
+       let c=document.getElementsByTagName("h2")
+       console.log(c)
+       //QUERYSELECTOR.....IT IS USED TO RETURN ENTIRE ELEMENT WHEN EVER WE HAVE MULTIPLE ELEMENT OF THE SAME TYPE BASED UPON THE PRIORITY
+       let d=document.querySelector("p")
+       console.log(d)
+       //QUERYSELECTORALL...IT IS USED TO RETURN ALL THE ELEMENT OF THE SAME TYPE IN  THE  FROM OF NODE LIST....
+       let e=document.querySelectorAll("h2")
+       console.log(e)
+
+
+       //DOM PROPERTIES
+       //DOCUMENT.HEAD....IT IS USED TO PROVIDE THE ENTIRE HEAD SEPARATYLY FROM THE STRUCTURE OF HTML
+       console.log(document.head)
+
+       //DOCUMENT.BODY...IT IS USED TO GET OR PROVE THE ENTIRE BODY SEPERATELY FROM THE ENTIRE STRUCTURE OF HTML...
+       console.log(document.body)
+
+       //DOCUMNET.TITLE..IT IS USED TO PROVIDE THE TITLE OF THE DOCUMNET INSIDE THE CONSOLE SEPARATLY
+       console.log(document.title)
+
+
+       //DOM MAINPULATION
+       //CREATING AN ELEMENT 
+       //ADDING AN ELEMENT 
+       //REMOVING AN ELEMENT
+
+     
+       //CREATE AN ELEMENT...INORDER TO CREATE AN ELEMENT WE HAVE TO USE DOCUMNET.CREATE ELEMENT...
+       let n=document.createElement("h1")
+       //INORDER TO ADD THE CONTENT OR INFROMATION INSIDE THE TAG WE USE INNERTEXT...
+       n.innerText="hello msd"
+       console.log(n)
+
+       let m=document.createElement("p")
+       m.innerText="hello raina"
+       console.log(m)
+       //ADDING ELEMENT...INORDER TO ADD AN ELEMENT INSIDE THE TREE WE USE APPENDCHILD...
+       
+       let parent=document.getElementById("parent")
+       console.log(parent)
+
+       parent.appendChild(n)
+       console.log(parent)
+
+       parent.appendChild(m)
+       console.log(parent)
+
+       //REMOVING AN ELEMENT...
+       console.log(parent)
+
+       let first=document.getElementById("helo")
+       first.remove()
+       console.log(parent)
+
+       let last=document.getElementById("demo1")
+       last.remove()
+       console.log(parent)
+
+
+       d.remove()
+       console.log(parent)
+
+
+       //DIFFERANCES BETWEEN INNERTEXT AND INNERHTML METHODS.....
+
+
+       //INNERTEXT...IT WILL RETURN ONLY THE TEXT OR THE CONTENT THAT IS PRESENT INSIDE THE ELEMENT...
+       console.log(parent)
+       console.log(parent.innerText)
+
+
+       //INNERHTML...IT WILL RETURN ALL THE HTML ELEMENT THAT ARE PRESENT INSIDE THE PARENT...
+       console.log(parent)
+       console.log(parent.innerHTML)
+       
+
+       //STYLING USING CSS ...
+       //PROVIDING STYLING BY TAKING REFERNCE FROM THE BODY...
+       
+       document.body.style.color="red"
+       document.body.style.backgroundColor="blue"
+       document.body.style.border="2px solid black"
+       document.body.style.textAlign="center"
+
+       //PROVIDING STYLING BY TAKING REFERENCE FROM A SINGLE ELEMNT...
+
+       a.style.color="orange"
+       a.style.backgroundColor="yellow"
+       a.style.border="2px solid black"
+       a.style.padding="20px"
+
+
+
+    </script>
+</body>
+</html>

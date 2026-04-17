@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+       //veriables....
+       {
+         console.log("var(global)");
+         var a;//declaration
+         a=22;//initialisation
+         console.log(a);
+
+         var a;//re-declaration
+         a=23;//re-initialisation
+         console.log(a)
+
+         var a=21;//re-initialisation//re-declaration
+         console.log(a);
+       }
+       console.log(a);
+       {
+        console.log("let (block)");
+        let a;//declaration
+         a=30;//initialistion
+         console.log(a);
+
+         //let a;//declaration(thorw error)
+          a=28;//initialistion
+         console.log(a);
+
+         a=30;
+         console.log(a)
+       }
+       {
+        console.log("const (block)")
+         const a=10;//initiaisation and declaration with in the same line that only works
+         console.log(a);
+         //can't provide re-initialisation and re-declaration 
+       }
+    </script>
+</body>
+</html>

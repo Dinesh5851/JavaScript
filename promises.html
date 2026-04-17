@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //PROMISES
+        //1.RESOLVED/FULFILLED 2.REJECT 3.PENDING
+        //CREATE A PROMISES
+        let mark=90;
+
+        let mypromise=new Promise((resolve,reject)=>{
+            if(mark>=90){
+                 resolve("YOU WILL GET A BIKE...")
+            }
+            else{
+                reject("BETTER LUCK NEXT TIME...")
+            }
+        })
+
+        //HANDLING THE PROMISE...
+
+        mypromise
+        .then((resolve)=>{
+            console.log("YOU WILL GET A BIKE...")
+
+        })
+        .catch((reject)=>{
+            console.log("BETTER LUCK NEXT TIME...")
+        })
+        .finally(()=>{
+            console.log("I AM FINALLY BLOCK")
+        })
+
+        console.log("when ever create a primises it will print last ")
+        console.log("print statemnt first print the element")
+
+
+        let network="yes";
+
+        let mepromise=new Promise((resolve,reject)=>{
+            if(network=="yes"){
+                resolve("NETWORK IS A AVAILABLE...")
+            }
+            else{
+                reject("NETWORK NOT AVAILABLE...")
+            }
+        })
+
+        // mepromise
+        // .then((resolve)=>{
+        //     console.log("NETWORK AVAILABLE....")
+        // })
+        // .catch((reject)=>{
+        //     console.log("NETWORK NOT AVAILABLE....")
+        // })
+        // .finally(()=>{
+        //     console.log("I AM FINALLY BLOCK...")
+        // })
+
+        //HANDLING THE PROMISE ASYNC AND AWAIT WAY...
+        async function demo() {
+            try {
+                let res=new mypromise
+                console.log(res)
+            } 
+            catch (error) {
+                console.log("NO BIKE BETA")
+            }
+            finally{
+                console.log("I AM A FINALLY BLOCK")
+            }
+            
+        } 
+        demo()
+        console.log("HII DINESH")
+        console.log("GOOD MORNING GUYS....")
+
+
+    </script>
+</body>
+</html>

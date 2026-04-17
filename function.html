@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //function...
+        console.log("Named Function............................");
+        function a(){
+            console.log("Hello a ");
+        }
+        a();
+        function b(a,b){
+            return a+b
+        }
+        console.log(b(20,30));
+        //OR
+
+        let c=b(10,12);
+        console.log(c);
+
+        //Function expresstion
+        console.log("Function expresstion.......................");
+        let x=function mintu()
+        {
+            console.log("hello mintu..")
+        }
+        x();
+
+        //OR
+
+        let y=function jintu(a,b){
+            return a+b;
+        }
+        console.log(y(10,20));
+
+        //....................................
+        console.log("Anonymous Function...................");
+        let d=function(){
+            console.log("I am Anonymous ......")
+        }
+        d();
+        let e=function(){
+            console.log("I Am Anonymous function.......")
+        }
+
+        //......................................
+        console.log("Nested Function.................")
+
+        function din(){
+            console.log("Hello Din.....")
+            function ali()
+            {
+                console.log("Hello ali....");
+            }
+            ali()
+            function sam()
+            {
+                console.log("Hello sam.....");
+            }
+            sam()
+        }
+        din()
+
+
+        function parent()
+        {
+            console.log("Hello parent...........")
+
+            function child1(){
+                console.log("Hello Child1.....")
+            }
+            child1()
+            function child2(){
+              console.log("Hello child2......")
+            }
+            child2()
+
+            function child3(){
+
+                console.log("Hello child3.........")
+            }
+            child3()
+        }
+        parent()
+
+
+        
+
+    </script>
+</body>
+</html>

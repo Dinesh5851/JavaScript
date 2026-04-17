@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //ARRAY
+        console.log("ARRAY....")
+        console.log("===============")
+        let arr=[10,20,30,40,50,60]
+        console.log(arr)
+        console.log("HOMOGENOUS ELEMENTS")
+
+        //HOMOGENOUS ELEMENTS
+        //INORDER TO GET SINGLE VALUE FROM THE ARRAY WE USE INDEX VALUE
+        console.log(arr[2])
+        console.log(arr[0])
+        console.log(arr[5])
+
+        let arr1=["raja",10,60n,"rani","chinntu"]//Hetrogenous
+        console.log("Hetrogenous")
+        console.log("============")
+        console.log(arr1)
+        console.log(arr1[2])
+        arr1[5]=10
+        console.log(arr1)
+
+        arr1[8]="end";
+        console.log(arr1)
+
+
+        //ARRAY METHOD...
+        console.log("ARRAY METHOD..")
+        console.log("===============")
+        //PUSH....IT IS USED TO ADD A VALUE OR AN ELEMENT AT THE ENDING OF THE ARRAY
+        console.log("push ...")
+        console.log("=========")
+        let names=["dinesh","cricket","player","ones","upon a time"]
+        console.log(names) 
+        names.push("university")
+
+
+        //POP IT IS USED TO REMOVE THE VALUE OR ELEMENTS FROM THE ENDING OF THE ARRAY
+        console.log("pop...")
+        console.log("=========")
+        names.pop("university")
+        console.log(names)
+
+        //SHIFT...IT IS USED TO REMOVE THE ELEMENT THE BEGINNING OF THE ARRAY............
+        console.log("SHIFT")
+        console.log("=================")
+        names.shift()
+        console.log(names)
+        names.shift()
+        console.log(names)
+
+
+        //UNSHIFT...IT IS USED TO ADD THE ELEMENT AT THE BEGNING OF THE ARRAY.......
+        console.log("UNSHIFT")
+        console.log("=================")
+        names.unshift("dinesh")
+        console.log(names)
+        names.unshift("cricket")
+        console.log(names)
+
+        //SLICE...IT IS USED TO EXTRACT A VALUE FROM THE ENTIRE ARRAY SEPARATELY...WHERE IT WILL NOT AFFECT THE ORIGINAL ARRAY...
+        console.log(names)
+        console.log("SLICE")
+        console.log("=================")
+        let a=names.slice(0,2)
+        console.log(a)
+
+        console.log(names)
+
+        //SPLICE...IT IS USED TO EXTRACT A VALUE FROM THE ENTIRE ARRAY SEPARATELY WHERE IT WILL AFFECT THE ORIGINAL VALUE..
+        console.log(names)
+        console.log("SPLICE")
+        console.log("=================")
+        // let b=names.splice(0,2)
+        // console.log(b)
+        // console.log(names)
+
+        //INDEXOF... IT IS USED TO GIVE OR PROVIDE THE INDEX VALUE FOR THE PARTICULAR ELEMENT...
+        console.log(names)
+        console.log("INDEXOF..")
+        console.log("==============")
+
+        let c=names.indexOf("dinesh")
+        console.log(c)
+
+        //AT... IT IS USED TO PROVIDE OR GET SINGLE ELEMENT FROM THE ENTIRE ARRAY WHERE WE HAVE TO PROVIDE INDEX VALUE
+        console.log(names)
+        console.log("AT..")
+        console.log("==============")
+        let d=names.at(2)
+        console.log(d)
+        let e=names.at(0)
+        console.log(e)
+
+
+        //INCLUDE IT IS USED TO CHECK WETHER THE VELAUE IS PRESEND OR NOT IF THE VALUE IS PRESENT IT WILL RETURN OPUTPUT AS TRUE OR FALSE
+        console.log(names)
+        console.log("INCLUDE..")
+        console.log("==============")
+        let g=names.includes("dinesh")
+        console.log(g)
+
+        //REVERSE...IT IS USED TO REVERSE THE ENTIRE ARRAY...
+        console.log("REVERSE..")
+        console.log("==============")
+        let f=names.reverse()
+        console.log(f)
+
+
+        //join...IT IS USED TO JOIN TWO ARRAY VALUES WHERE WE HAVE TO PROVIDE THE VALUE
+        console.log(names)
+        let x=names.join("the Great")
+        console.log(x) 
+
+        
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+</html>

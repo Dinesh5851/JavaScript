@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //ARRAY...
+        //using normal way...
+        let obj=[1,2,3,4]
+        console.log(obj)
+
+        let obj1=[...obj,5,6,7,8]
+        console.log(obj1)
+
+        //USING SPREAD OPERATORS....
+        let obj3=[...obj1,9,10]
+        console.log(obj3)
+
+        
+        //by using object...
+        let arr={
+            name:"dinesh",
+            age:24
+        }
+        console.log(arr)
+
+        let arr1={
+            ...arr,
+            city:"Kallakurichi",
+            state:"tamilnadu"
+        }
+        console.log(arr1)
+
+        let arr2={
+            ...arr1,
+            phone:"827091644",
+            language:"tamil"
+        }
+        console.log(arr2)
+
+
+
+    </script>
+</body>
+</html>

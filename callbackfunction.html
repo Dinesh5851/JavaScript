@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        console.log("Callback Function");
+        console.log("====================");
+        function add(a){
+            console.log("I am Addition")
+            a();
+        }
+        add(function raja(){
+            console.log("Hi am raja")
+        })
+        console.log("______________________________")
+        //HIGHER ORDER FUNCTION
+        console.log("Higher order Function")
+        console.log("======================")
+        console.log("EXAMPLE 1 ")
+        function calculate(c){
+            return c+200
+        }
+        function bonus(a,b){
+            let result=a(b)
+            console.log(result)
+        }
+        bonus(calculate,100)
+
+
+        console.log("EXAMPLE 2 ")
+        function sumof(d){
+            return d+2000
+        }
+        function sub(a,b){
+            let result=a(b)
+            console.log(result)
+        }
+        bonus(sumof,100)
+    </script>
+</body>
+</html>
